@@ -46,7 +46,7 @@ export const skillCategories = [
 
 export const education = {
   school: 'STI College San Jose Del Monte',
-  degree: "Bachelor's Degree in Computer Engineering",
+  degree: "Bachelor of Science in Computer Engineering",
   status: 'Graduated',
 }
 
