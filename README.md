@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Micoh Angelo B. Ojeñar — Portfolio
 
 A modern, responsive portfolio built with **React**, **Vite**, **Tailwind CSS**, and **Framer Motion**.
@@ -45,3 +46,6 @@ src/
 | Vite | Fast dev server & build |
 | Tailwind CSS | Utility-first styling |
 | Framer Motion | Animations & scroll effects |
+=======
+# Portfolio-Website
+>>>>>>> 9520ccfa10bedd4aee05b0c20c708dd638bc6e64
